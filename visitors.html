@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Visitors · NovaTech Global</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+  <div class="container flex between">
+    <a class="brand" href="index.html">NovaTech Global</a>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="company.html">Company Info</a>
+      <a href="services.html">Products & Solutions</a>
+      <a href="resources.html">Client Resources</a>
+      <a href="careers.html">Careers</a>
+      <a class="cta" href="visitors.html">Visitors</a>
+    </nav>
+  </div>
+</header>
+  <main class="container">
+  
+<h1>Visitors Page – Enquiry Form</h1>
+<p>Have a question about our services? Send us an enquiry and we'll get back to you.</p>
+
+<form id="enquiryForm" class="card mt-2" onsubmit="validateAndDisplay(event)">
+  <div class="row">
+    <div>
+      <label for="fullName">Full Name *</label>
+      <input id="fullName" name="fullName" placeholder="e.g., Nguyen Van A" />
+    </div>
+    <div>
+      <label for="email">Email *</label>
+      <input id="email" name="email" type="email" placeholder="you@example.com" />
+    </div>
+  </div>
+
+  <div class="row mt-1">
+    <div>
+      <label for="topic">Topic *</label>
+      <select id="topic" name="topic">
+        <option value="">-- Select a topic --</option>
+        <option>Sales Enquiry</option>
+        <option>Technical Support</option>
+        <option>Partnership</option>
+        <option>Other</option>
+      </select>
+    </div>
+    <div>
+      <label for="priority">Priority *</label>
+      <select id="priority" name="priority">
+        <option value="">-- Select priority --</option>
+        <option>Low</option>
+        <option>Normal</option>
+        <option>High</option>
+        <option>Urgent</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="row mt-1">
+    <div>
+      <label for="product">Product / Service</label>
+      <select id="product" name="product">
+        <option>NovaCloud</option>
+        <option>Vision Suite</option>
+        <option>Language Suite</option>
+        <option>IoT Edge</option>
+      </select>
+    </div>
+    <div>
+      <label for="country">Country</label>
+      <input id="country" name="country" placeholder="e.g., Viet Nam" />
+    </div>
+  </div>
+<div class="row-1 mt-1">
+  <fieldset class="card" style="padding:1rem;">
+    <legend>Preferred Contact Method *</legend>
+    <div class="check-col">
+      <label class="check">
+        <input type="checkbox" name="contactMethod" value="Email" checked />
+        <span>Email</span>
+      </label>
+      <label class="check">
+        <input type="checkbox" name="contactMethod" value="Phone" />
+        <span>Phone</span>
+      </label>
+      <label class="check">
+        <input type="checkbox" name="contactMethod" value="In-Person" />
+        <span>In-Person</span>
+      </label>
+    </div>
+  </fieldset>
+</div>
+
+  <div class="row-1 mt-1">
+    <div>
+      <label for="message">Message *</label>
+      <textarea id="message" name="message" placeholder="Tell us more..."></textarea>
+    </div>
+  </div>
+
+ <div class="row mt-1 check-row">
+  <label class="check">
+    <input type="checkbox" id="subscribe" />
+    <span>Subscribe to updates</span>
+  </label>
+
+  <label class="check">
+    <input type="checkbox" id="agreement" />
+    <span>I agree to the privacy notice *</span>
+  </label>
+</div>
+
+  <div class="form-actions">
+    <button type="submit" class="cta-btn">Submit</button>
+    <button type="button" onclick="resetForm()" class="btn-secondary">Reset</button>
+  </div>
+</form>
+
+<div id="output" class="mt-2"></div>
+
+  </main>
+  <footer class="site-footer">
+  <div class="container grid-3">
+    <div>
+      <h4>NovaTech Global</h4>
+      <p>Innovating across cloud, AI, and connected devices.</p>
+    </div>
+    <div>
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="services.html#ai">AI Services</a></li>
+        <li><a href="services.html#cloud">Cloud Platform</a></li>
+        <li><a href="company.html#locations">Locations</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <p><a href="mailto:contact@novatech.example">contact@novatech.example</a></p>
+      <p>+1 (555) 010-0101</p>
+    </div>
+  </div>
+  <p class="small center">© 2025 NovaTech Global. Built 2025-10-17 10:30 for CBWP2203.</p>
+</footer>
+  <script src="assets/js/form.js"></script>
+<script src="assets/js/active.js" defer></script>
+
+</body>
+</html>
